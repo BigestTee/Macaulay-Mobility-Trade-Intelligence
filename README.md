@@ -2,7 +2,7 @@
 
 **Portfolio case study · Christiana Thomas Elumelu · December 2026**
 
-[Explore the live commercial website](https://macaulay-mobility-group.rationalcoach256.chatgpt.site) · [View the trade inquiry page](https://macaulay-mobility-group.rationalcoach256.chatgpt.site/contact)
+[Explore the live commercial website](https://macaulay-mobility.pages.dev/) · [View the trade inquiry page](https://macaulay-mobility.pages.dev/contact)
 
 > A live automotive trade inquiry platform that connects a public-facing business website to automated acknowledgements, a private lead register and decision-ready market analytics.
 
