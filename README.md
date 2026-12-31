@@ -84,6 +84,6 @@ Future enhancements could include monthly trend reporting, lead-to-quote convers
 
 Data modeling · Google Sheets · Business intelligence · Dashboard design · Workflow automation · HTML/CSS · JavaScript · Data quality validation · Privacy-aware reporting · Commercial web deployment
 
-**Project documentation:** Christiana Thomas Elumelu | AI-assisted implementation and quality assurance.
+**Project documentation:** Christiana Thomas Elumelu.
 
 *This public case study documents the workflow and design decisions. The live inquiry register, operational data and credentials remain private.*
